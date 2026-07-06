@@ -1,0 +1,76 @@
+header{
+    display:flex;
+    justify-content: space-between;
+    padding: 6px;
+    background-color: #FCBACB;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    
+
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    flex-direction: row;
+    gap: 1.5rem;
+}
+#hero{
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    flex-direction: column;
+    text-align: right;
+    background-image: url(pexels-ron-lach-10536629.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center 70%;
+    min-height: 90vh;
+    padding-left: 5%;
+}
+#btn{
+    border-radius: 10px;
+    background-color: blueviolet;
+    color: white;
+    padding: 0.4rem 1.5rem;
+
+}
+nav a{
+    text-decoration: none;
+}
+button a{
+    text-decoration: none;
+
+}
+#hero h1{
+    font-size: 4rem; /* adjust to taste — try 3.5rem–5rem */
+    font-weight: 700;
+    line-height: 1.1; /* tighter than default, so big text doesn't look loose */
+    max-width: 700px; /* prevents the line from stretching the full width, which would hurt readability */
+    margin-bottom: 1rem;
+}
+
+#hero p{
+    font-size: 1.1rem;
+    max-width: 500px; /* narrower than h1, common pattern to guide the eye */
+    color: blue;
+}
+#btnn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20%;
+    
+    align-self: center;
+    gap: 1rem;
+}
+.btn{
+color:#FCBACB;
+border-radius:10px;
+    padding: 0.4rem 1.5rem;
+    
+
+}
